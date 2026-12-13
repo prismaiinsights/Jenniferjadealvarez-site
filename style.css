@@ -193,22 +193,16 @@ section { padding: clamp(80px, 11vw, 150px) 0; position: relative; }
 /* ---------- "Meet Jennifer" scattered portraits ---------- */
 .people { background: var(--sand); overflow: hidden; padding: clamp(90px, 12vw, 160px) 0; }
 .people .watermark { left: 50%; top: 50%; transform: translate(-50%, -52%); color: var(--ink); opacity: .05; }
-.people-stage { position: relative; min-height: 980px; }
-.people-center { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(470px, 90%); text-align: center; z-index: 3; }
+.people-stage { display: grid; grid-template-columns: repeat(6, 1fr); gap: 24px; align-items: start; }
+.people-center { grid-column: 1 / -1; grid-row: 1; width: min(640px, 100%); margin: 0 auto 56px; text-align: center; position: relative; z-index: 3; }
 .people-center h2 { font-size: clamp(2.6rem, 5.4vw, 4.8rem); }
-.person { position: absolute; margin: 0; z-index: 2; width: clamp(150px, 14vw, 200px); }
+.person { margin: 0; position: relative; z-index: 2; }
 .person img { width: 100%; aspect-ratio: 4/5; object-fit: cover; filter: grayscale(1) contrast(1.05); transition: filter .6s ease, transform .8s ease; }
 .person a { display: block; overflow: hidden; }
 .person:hover img, .person a:focus-visible img { filter: none; transform: scale(1.03); }
-.person figcaption { font-family: var(--serif); font-size: 1.35rem; letter-spacing: -.01em; margin-top: 10px; line-height: 1.1; }
+.person figcaption { font-family: var(--serif); font-size: 1.35rem; letter-spacing: -.01em; margin-top: 12px; line-height: 1.1; }
 .person figcaption small { display: block; font-family: var(--sans); font-size: .76rem; letter-spacing: 0; opacity: .7; margin-top: 4px; }
-.p1 { left: 1%; top: 0; } .p2 { left: 8%; top: 40%; } .p3 { left: 0; bottom: 0; }
-.p4 { right: 3%; top: 2%; } .p5 { right: 0; top: 46%; } .p6 { right: 14%; bottom: -2%; }
-@media (max-width: 960px) {
-  .people-stage { min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-  .people-center { position: static; transform: none; grid-column: 1 / -1; grid-row: 1; width: 100%; margin-bottom: 20px; }
-  .person { position: static; width: auto; }
-}
+@media (max-width: 960px) { .people-stage { grid-template-columns: repeat(3, 1fr); gap: 22px; } .people-center { margin-bottom: 32px; } }
 @media (max-width: 560px) { .people-stage { grid-template-columns: repeat(2, 1fr); } }
 
 /* credential row */
