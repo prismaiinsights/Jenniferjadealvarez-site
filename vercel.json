@@ -231,7 +231,7 @@
   "rewrites": [
     {
       "source": "/sunday-edit/posts/:slug",
-      "destination": "/:slug.html"
+      "destination": "/:slug"
     }
   ]
 }
