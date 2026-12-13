@@ -1,0 +1,231 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/business-coaching",
+      "destination": "/work-with-me",
+      "permanent": true
+    },
+    {
+      "source": "/stylist-coaching",
+      "destination": "/work-with-me",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/work-with-me",
+      "permanent": true
+    },
+    {
+      "source": "/free-tools",
+      "destination": "/work-with-me",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/thank-you",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-scale-your-salon-business-5-key-steps-to-working-with-a-virtual-assistant",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/branding-and-authenticity-why-they-matter-more-than-ever",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/your-website-the-most-important-employee-in-your-salon",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/attracting-your-dream-client",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/five-career-paths-after-beauty-school",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/visualize-before-you-begin",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-assist-a-star-stylist-and-win-them-over",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/interview-tips",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/three-ways-to-grow-your-client-base",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/5-steps-to-making-more-money",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-become-more-confident-when-networking",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/the-retail-journey",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/pricing-discount-strategy-to-match-your-worth",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/setting-boundaries-in-your-salon-business",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/building-a-business-doing-more-of-what-you-love",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/should-you-start-a-salon-suite-or-a-salon",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/the-one-star-client",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/fall-in-love-with-what-you-do",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/getting-out-of-a-toxic-salon-environment-with-meg-gilbert",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/making-massive-progress-in-your-business",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/managing-expectations",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/building-a-team-with-talent-match-ft-stef-fox",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-transform-your-career",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-build-your-clientele-faster",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/are-you-ready-for-an-assistant",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/which-career-path-is-right-for-you",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/why-you-need-social-proof-to-grow-your-clientele",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/enhancing-the-guest-experience-without-a-front-desk",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/why-is-retail-important",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/soft-skills-vs-hard-skills",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/7-types-of-salon-marketing",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/money-money-money",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/focus-on-this",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-set-your-salon-up-for-success-in-2025",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/to-the-struggling-salon-owner-dont-give-up",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/category/:path*",
+      "destination": "/sunday-edit",
+      "permanent": true
+    },
+    {
+      "source": "/feed",
+      "destination": "/sunday-edit",
+      "permanent": true
+    }
+  ]
+}
