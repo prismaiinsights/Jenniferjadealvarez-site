@@ -64,7 +64,7 @@ p { margin: 0 0 1.1em; }
   font-family: var(--serif); font-size: 1rem; letter-spacing: .34em; text-transform: uppercase; white-space: nowrap;
 }
 .lockup .mark { display: block; width: 2.9em; height: 2.9em; flex: none; background: currentColor;
-  -webkit-mask: url(/assets/img/ja-logo.png) center / contain no-repeat; mask: url(/assets/img/ja-logo.png) center / contain no-repeat; }
+  -webkit-mask: url(/ja-logo.png) center / contain no-repeat; mask: url(/ja-logo.png) center / contain no-repeat; }
 .lockup--sm { font-size: .78rem; letter-spacing: .3em; }
 
 /* ---------- Buttons (square, sentence case) ---------- */
@@ -333,7 +333,7 @@ section { padding: clamp(80px, 11vw, 150px) 0; position: relative; }
 .footer-mark { display: flex; justify-content: center; align-items: center; gap: .5em; margin: clamp(70px, 9vw, 120px) 0 clamp(40px, 5vw, 60px); font-family: var(--serif); font-size: clamp(1.4rem, 5.4vw, 6.4rem); letter-spacing: .16em; text-transform: uppercase; line-height: 1; white-space: nowrap; }
 .footer-mark { flex-direction: column; gap: .25em; }
 .footer-mark .mark { display: block; width: 1.5em; height: 1.5em; background: var(--gold);
-  -webkit-mask: url(/assets/img/ja-logo.png) center / contain no-repeat; mask: url(/assets/img/ja-logo.png) center / contain no-repeat; }
+  -webkit-mask: url(/ja-logo.png) center / contain no-repeat; mask: url(/ja-logo.png) center / contain no-repeat; }
 .footer-bottom { padding-top: 22px; border-top: 1px solid var(--line-light); font-size: .78rem; opacity: .65; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
 @media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-grid > div:first-child { grid-column: 1 / -1; } }
 

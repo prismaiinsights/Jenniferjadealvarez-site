@@ -227,5 +227,11 @@
       "destination": "/sunday-edit",
       "permanent": true
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/sunday-edit/posts/:slug",
+      "destination": "/:slug.html"
+    }
   ]
 }

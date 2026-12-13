@@ -12,8 +12,8 @@ Links use clean URLs like `/about`, which Vercel handles. Opening the HTML files
 | Speaking (Leads to Loyalty) | `speaking.html` |
 | Podcast | `podcast.html` |
 | About / Bio | `about.html` |
-| The Sunday Edit (blog) | `sunday-edit/index.html` |
-| Blog posts | `sunday-edit/posts/*.html` |
+| The Sunday Edit (blog) | `sunday-edit.html` |
+| Blog posts | one `.html` file per post, in the main folder (its web address is `/sunday-edit/posts/` plus the file name) |
 
 ## Change a link
 
@@ -25,9 +25,9 @@ To change one, search the whole folder for the old link and replace it with the 
 
 ## Write a new Sunday Edit post
 
-1. Copy `sunday-edit/posts/_template.html` and rename it, for example `2027-01-03-new-year-new-rhythm.html`
+1. Copy `_template.html` and rename it, for example `new-year-new-rhythm.html`
 2. Replace the title, date, description and writing. Delete the `noindex` line.
-3. In `sunday-edit/index.html`, copy one `<a class="post-card">` block, paste it at the top of the list, and update it.
+3. In `sunday-edit.html`, copy one `<a class="post-card">` block, paste it at the top of the list, and update it.
 4. Add the new page to `sitemap.xml`.
 
 ## Add a podcast episode
@@ -36,7 +36,7 @@ In `podcast.html`, copy one `<a class="episode">` block, paste it at the top, an
 
 ## Photos
 
-New brand photos are in `assets/img/`, sized for the web (all under 220 KB).
+Everything lives in one folder with no subfolders, so you can drag the whole thing into GitHub from Safari. Photos are sized for the web (all under 220 KB).
 
 Wide photos for the full-screen heroes and home panels (1920 x 1080):
 
@@ -91,7 +91,7 @@ Each video has a matching `.jpg` with the same name. That picture shows while th
    - All other photos are **tall** (portrait, 4:5). Export at 1000 px wide.
    - Save as JPG at about 70 to 80% quality so each one is under 300 KB. Big photos make the site slow, and Google notices.
 3. Rename your new file to the **exact same name** as the old one, including lowercase and dashes.
-4. On GitHub, open `assets/img` (or `assets/video`), click **Add file > Upload files**, drop your file in, and click **Commit changes**. It replaces the old one. Vercel updates the live site in about a minute.
+4. On GitHub, click **Add file > Upload files**, drop your file in, and click **Commit changes**. It replaces the old one. Vercel updates the live site in about a minute.
 
 For a video: use an MP4 with no sound, 5 to 15 seconds long, under 3 MB. Replace the matching `.jpg` too, with a still from the new video.
 
@@ -99,7 +99,7 @@ For a video: use an MP4 with no sound, 5 to 15 seconds long, under 3 MB. Replace
 
 After you swap a hero photo, check the page on your phone. If your face ends up behind the headline, use the `--focus` trick above to slide the photo over.
 
-The "speaker at" logos live in `assets/img/logos/`. To add a new one, drop the logo file in that folder and copy one of the logo lines on the About page.
+The "speaker at" logos are the `.svg` files. To add a new one, drop the logo file in the main folder and copy one of the logo lines on the About page.
 
 ## SEO, AEO and schema: what is built in
 
