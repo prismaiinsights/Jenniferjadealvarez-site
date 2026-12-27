@@ -232,6 +232,10 @@
     {
       "source": "/sunday-edit/posts/:slug",
       "destination": "/:slug"
+    },
+    {
+      "source": "/freedom-calculator/start",
+      "destination": "/freedom-calculator-start"
     }
   ]
 }
