@@ -80,7 +80,7 @@ main{flex:1;display:flex;flex-direction:column;position:relative;overflow:hidden
 .opt[aria-pressed=true]{border-color:var(--wine);background:var(--wine);color:var(--on)}.opt[aria-pressed=true]::before{background:var(--goldb);border-color:var(--goldb)}
 @media(hover:hover){.opt:hover{border-color:#bfa65c;transform:translateY(-3px);box-shadow:0 12px 26px rgba(30,27,28,.12),0 0 0 1px #d8c587}}
 label{display:block;font-size:14px;font-weight:600;margin:20px 0 7px}label small{font-size:14px;font-weight:400;color:var(--soft)}
-input,textarea{display:block;width:100%;min-height:54px;padding:14px 16px;border:1px solid #b9ad97;border-radius:10px;background:#fff;color:var(--ink);font:16px/1.5 Montserrat,system-ui,sans-serif}textarea{min-height:120px;resize:vertical}
+input,textarea{display:block;width:100%;min-height:54px;padding:14px 16px;border:1px solid #857960;border-radius:10px;background:#fff;color:var(--ink);font:16px/1.5 Montserrat,system-ui,sans-serif}textarea{min-height:120px;resize:vertical}
 .money{position:relative}.money::before{content:"$";position:absolute;left:16px;top:14px;color:var(--soft)}.money input{padding-left:32px}
 .row{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;margin-top:28px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 32px;background:var(--wine);color:var(--on);font:600 15px Montserrat,system-ui,sans-serif;letter-spacing:.03em;border:1px solid var(--wine);border-radius:6px;cursor:pointer;box-shadow:inset 0 0 0 3px var(--wine),inset 0 0 0 4px rgba(216,197,135,.55);transition:background .2s,box-shadow .2s,transform .2s}
@@ -89,6 +89,7 @@ input,textarea{display:block;width:100%;min-height:54px;padding:14px 16px;border
 .back{background:none;border:0;color:var(--soft);font:500 14px Montserrat,system-ui,sans-serif;cursor:pointer;min-height:44px;padding:6px 0;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#bfa65c}
 .err{color:#a3262d;font-size:14px;font-weight:500;margin:16px 0 0}.err:empty{display:none}
 .tag{font-size:13px;color:var(--soft);margin:18px 0 0}
+.tag a{color:var(--wine)}
 .sig{margin-top:26px;font:italic 400 26px/1.2 var(--serif);color:var(--wine)}
 :focus-visible{outline:2px solid var(--wine);outline-offset:3px}
 footer{position:relative;text-align:center;font-size:13px;color:rgba(245,240,230,.8);padding:0 16px 32px}
@@ -106,7 +107,7 @@ var base=[
 {k:"about",q:"Who are you?",h:"Use the same email you paid with, so I can match your answers.",f:[["First name","text"],["Salon or spa name","text"],["Email","email"]]},
 {k:"quiz",q:"Did you take the VOLUME quiz?",h:"If you did, I already have some of your answers. I won't ask for them again.",o:["Yes","No, or I'm not sure"]},
 {k:"want",q:"What do you want most from these 90 days?",h:"Pick one. We'll keep coming back to it.",o:["Hours back in my week","More clients on the books","A team that can run things without me","To stop paying for things that don't work"]},
-{k:"helper",q:"Who will help you run your marketing?",h:"They can come to every call at no extra cost.",o:["My front desk or manager","A VA I already have","No one yet. I need help finding a VA"],f:[["Their first name <small>(if you have someone)</small>","text"],["Their email <small>(so I can invite them)</small>","email"]]},
+{k:"helper",q:"Who will help you run your marketing?",h:"They can come to every call at no extra cost. If you share their email, please check with them first. I'll only use it to invite them and send program details.",o:["My front desk or manager","A VA I already have","No one yet. I need help finding a VA"],f:[["Their first name <small>(if you have someone)</small>","text"],["Their email <small>(so I can invite them)</small>","email"]]},
 {k:"soft",q:"What booking software do you use?",h:"This is the tool that holds your appointments.",f:[["Name of your booking software","text"]]},
 {k:"web",q:"Who can make changes to your website?",h:"We'll add one new page to it in Week 3. Please don't send me any passwords.",o:["Me or someone on my team","A web person I pay","I'm not sure","I don't have a website"]},
 {k:"nums",q:"What were your numbers last month?",h:"Look at last month's sales report. A close guess is fine. Please don't share client names.",f:[["Total sales","text","$"],["How many new clients came in","text"]]},
@@ -131,7 +132,7 @@ function paint(html,focus){
  card.innerHTML='<div class="in-up">'+html+'</div>';document.body.classList.toggle("busy",i>=0);
  if(focus){card.querySelector("h2").focus({preventScroll:true});var t=card.getBoundingClientRect().top;if(t<0)window.scrollTo(0,window.scrollY+t-24)}
 }
-function intro(f){i=-1;paint('<div class="center"><div class="orn" aria-hidden="true"><span></span></div><h2 tabindex="-1">A few quick questions so I can get to know your salon</h2><p class="soft">Have last month\'s sales report close by. A close guess is fine if you can\'t find it.</p><div class="meta"><span>About 10 minutes</span><span>One question at a time</span></div><button type="button" class="btn" id="go">Start</button></div>',f);$("go").onclick=function(){i=0;draw(1)}}
+function intro(f){i=-1;paint('<div class="center"><div class="orn" aria-hidden="true"><span></span></div><h2 tabindex="-1">A few quick questions so I can get to know your salon</h2><p class="soft">Have last month\'s sales report close by. A close guess is fine if you can\'t find it.</p><div class="meta"><span>About 10 minutes</span><span>One question at a time</span></div><button type="button" class="btn" id="go">Start</button><p class="tag">I use your answers to plan your 90 days and support you in the program. They\'re saved in Jotform, the form tool I use, and I don\'t sell them. See the <a href="/privacy">privacy policy</a>.</p></div>',f);$("go").onclick=function(){i=0;draw(1)}}
 function track(n){var h='<div class="bar" aria-hidden="true"><i style="width:'+(i/(n-1)*100)+'%"></i>';for(var k=0;k<n;k++)h+='<b style="left:'+(k/(n-1)*100)+'%" class="'+(k<i?"full":k===i?"now":"")+'"></b>';return h+'</div>'}
 function draw(f){
  var L=qs(),c=L[i],last=i===L.length-1;
@@ -141,6 +142,7 @@ function draw(f){
   var box=x[1]==="area"?'<textarea id="'+id+'" maxlength="2000">'+v+'</textarea>':'<input id="'+id+'" type="'+x[1]+'" maxlength="200" value="'+v+'"'+ac+'>';
   return '<label for="'+id+'">'+x[0]+'</label>'+(x[2]==="$"?'<div class="money">'+box+'</div>':box)}).join("")
  +'<p class="err" id="err" role="alert"></p><div class="row"><button type="button" class="btn" id="n">'+(last?"Send my answers":"Next")+'</button><button type="button" class="back" id="b">Back</button></div>'
+ +(last?'<p class="tag">When you tap Send, your answers go to me through Jotform so I can plan your 90 days. <a href="/privacy">Privacy policy</a></p>':'')
  +(!LIVE&&extra.indexOf(c)>-1?'<p class="tag">Preview note: only people who skipped the quiz see this one.</p>':''),f);
  card.querySelectorAll(".opt").forEach(function(b){b.onclick=function(){A[c.k]=+b.dataset.n;keep();$("err").textContent="";card.querySelectorAll(".opt").forEach(function(x){x.setAttribute("aria-pressed",x===b)})}});
  card.querySelectorAll("input,textarea").forEach(function(x){x.oninput=function(){A[x.id]=x.value;keep()};x.onkeydown=function(e){if(e.key==="Enter"&&x.tagName==="INPUT")$("n").click()}});

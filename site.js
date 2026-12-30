@@ -15,6 +15,10 @@ document.addEventListener("DOMContentLoaded", () => {
       const open = drawer.classList.toggle("open");
       header.classList.toggle("menu-open", open);
       toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && drawer.classList.contains("open")) { toggle.click(); toggle.focus(); }
     });
   }
 
@@ -32,6 +36,22 @@ document.addEventListener("DOMContentLoaded", () => {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     document.querySelectorAll("video[autoplay]").forEach((v) => { v.removeAttribute("autoplay"); v.pause(); });
   }
+
+  // A pause button on every clip that plays by itself.
+  document.querySelectorAll(".vid video, .cine > video, .chapter > video").forEach((v) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "vid-btn";
+    const paint = () => {
+      b.textContent = v.paused ? "Play" : "Pause";
+      b.setAttribute("aria-label", (v.paused ? "Play" : "Pause") + " video: " + (v.getAttribute("aria-label") || "clip"));
+    };
+    b.addEventListener("click", () => { if (v.paused) { v.play(); } else { v.removeAttribute("autoplay"); v.pause(); } });
+    v.addEventListener("play", paint);
+    v.addEventListener("pause", paint);
+    paint();
+    v.after(b);
+  });
 
   document.querySelectorAll("a.yt[data-yt]").forEach((a) => {
     a.addEventListener("click", (e) => {

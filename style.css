@@ -151,7 +151,7 @@ section { padding: clamp(80px, 11vw, 150px) 0; position: relative; }
 .cine__content h1 { max-width: 12ch; margin-bottom: .3em; font-size: clamp(2.6rem, 5.4vw, 5.2rem); }
 .cine__content > * { max-width: 600px; }
 .cine__content > p:not(.eyebrow) { max-width: 520px; font-size: 1.02rem; opacity: .92; }
-.kenburns { animation: kb 22s ease-out both; transform-origin: 40% 40%; }
+.kenburns { animation: kb 5s ease-out both; transform-origin: 40% 40%; }
 @keyframes kb { from { transform: scale(1.08); } to { transform: scale(1); } }
 
 /* floating note card, bottom right */
@@ -258,7 +258,7 @@ section { padding: clamp(80px, 11vw, 150px) 0; position: relative; }
 }
 .episode:hover { background: var(--sand); padding-inline: 16px; }
 .episode .num { font-family: var(--serif); font-style: italic; font-size: 1.5rem; color: var(--oxblood); }
-.episode h4 { font-size: 1.2rem; margin: 0; letter-spacing: -.01em; }
+.episode h3 { font-size: 1.2rem; margin: 0; letter-spacing: -.01em; }
 .episode .play { font-size: .82rem; font-weight: 500; }
 .episode .play::after { content: " \2197"; }
 @media (max-width: 640px) { .episode { grid-template-columns: 1fr; gap: 6px; } }
@@ -320,7 +320,7 @@ section { padding: clamp(80px, 11vw, 150px) 0; position: relative; }
 .site-footer { background: var(--ink); color: var(--sand); padding: clamp(80px, 9vw, 120px) 0 110px; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; }
 .site-footer .script { font-size: 2.4rem; display: block; margin-bottom: .3em; }
-.site-footer h4 { font-family: var(--sans); font-size: .76rem; font-weight: 500; opacity: .6; margin-bottom: 1.2em; }
+.site-footer h2 { letter-spacing: .005em; line-height: 1.7; font-family: var(--sans); font-size: .76rem; font-weight: 500; opacity: .6; margin-bottom: 1.2em; }
 .site-footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .site-footer a { text-decoration: none; font-size: .9rem; opacity: .9; }
 .site-footer a:hover { opacity: 1; color: var(--gold); }
@@ -430,3 +430,33 @@ section { padding: clamp(80px, 11vw, 150px) 0; position: relative; }
 .quote--feature { background: none; border: 0; padding: 0; margin-bottom: 32px; align-items: center; text-align: center; }
 .quote--feature blockquote { font-size: clamp(1.4rem, 2.6vw, 2.1rem); line-height: 1.45; }
 @media (max-width: 760px) { .quotes { grid-template-columns: 1fr; } }
+
+/* Posts: side margins on phones and small tablets */
+@media (max-width: 800px) { .article { width: auto; padding-left: 24px; padding-right: 24px; } }
+/* Latest post card on Home: readable label on black */
+.feature .eyebrow { color: var(--gold); }
+
+/* ---------- Accessibility ---------- */
+.skip { position: fixed; left: 16px; top: -80px; z-index: 100; background: var(--ink); color: var(--sand); padding: 14px 22px; text-decoration: none; }
+.skip:focus { top: 12px; }
+:focus-visible { outline: 3px solid var(--oxblood); outline-offset: 3px; box-shadow: 0 0 0 3px #fff; }
+main:focus, main:focus-visible { outline: none; box-shadow: none; }
+.book-bar { visibility: hidden; transition: transform .45s ease, visibility 0s .45s; }
+.book-bar.show { visibility: visible; transition: transform .45s ease, visibility 0s; }
+/* Darker behind the words on photos, so they are easy to read */
+.cine__shade::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(26,25,23,.62) 0, rgba(26,25,23,.5) 74px, rgba(26,25,23,0) 170px); }
+@media (min-width: 861px) {
+  .cine__shade::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(26,25,23,.55) 0%, rgba(26,25,23,.5) 42%, rgba(26,25,23,0) 66%); }
+  .cine--right .cine__shade::after { background: linear-gradient(270deg, rgba(26,25,23,.55) 0%, rgba(26,25,23,.5) 46%, rgba(26,25,23,0) 68%); }
+  .cine--split .cine__shade::after { content: none; }
+}
+/* Pause button on the moving clips */
+.vid { position: relative; }
+.vid-btn { position: absolute; right: 14px; bottom: 14px; z-index: 5; min-width: 44px; min-height: 44px; padding: 8px 14px; background: rgba(26,25,23,.85); color: var(--sand); border: 1px solid var(--sand); font: 500 .8rem/1.2 var(--sans); cursor: pointer; }
+.cine > .vid-btn, .chapter > .vid-btn { bottom: auto; top: 92px; right: var(--pad); }
+/* Policy pages */
+.legal { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.site-footer .legal a { font-size: inherit; opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+.article .body.policy { font-family: var(--sans); font-size: 1rem; line-height: 1.75; }
+.article .body.policy h2 { font-size: clamp(1.45rem, 2.4vw, 1.8rem); }
+.article .body.policy li { margin-bottom: .5em; }
